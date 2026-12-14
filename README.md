@@ -52,16 +52,3 @@ gcc *.c -o projet
 
 You can also open `projet c 2.cbp` with Code::Blocks.
 
-## Limitations
-
-- Limited graph size
-- Text-only interface
-- No automatic saving
-
-## Authors
-
-- Rayen Khammassi
-- Youssef Besbes
-
-Supervised by Mme Dridi Kaouther and Mme Ibtissem Ben Ouhiba.
-Institut Supérieur de Gestion, April 2026.
